@@ -22,7 +22,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📚 Book RAG Agent \n CS403 DATA BASE  ")
+st.title("📚 Book RAG Agent \n    CS403 DATA BASE  ")
 
 # Check API Keys
 if not GROQ_API_KEY:
@@ -50,7 +50,7 @@ pdf_path = "data/CS403 Handouts.pdf"
 loader = PyPDFLoader(pdf_path)
 documents = loader.load()
 
-# st.success(f"Loaded {len(documents)} pages.")
+st.success(f"Loaded {len(documents)} pages.")
 
 # Split into chunks
 text_splitter = RecursiveCharacterTextSplitter(
@@ -60,9 +60,22 @@ text_splitter = RecursiveCharacterTextSplitter(
 
 chunks = text_splitter.split_documents(documents)
 
+st.success(f"Created {len(chunks)} chunks.")
+
+# # Load Embedding Model
+# embeddings = HuggingFaceEmbeddings(
+#     model_name="sentence-transformers/all-MiniLM-L6-v2"
+# )
+
+# st.success("Embedding model loaded successfully!")
+
+# # Test embedding
+# sample_vector = embeddings.embed_query(chunks[0].page_content)
+
+# st.success(f"Embedding dimension: {len(sample_vector)}")
 
 # Display first chunk
-st.subheader("Ask anything")
+st.subheader("First Chunk Preview")
 st.write(chunks[0].page_content[:1000])
 
 # Ask a question
