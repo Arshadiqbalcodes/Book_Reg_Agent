@@ -22,7 +22,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📚 Book RAG Agent /n   CS403 DATA BASE ")
+st.title("📚 Book RAG Agent \n  CS403 DATA BASE ")
 
 # Check API Keys
 if not GROQ_API_KEY:
