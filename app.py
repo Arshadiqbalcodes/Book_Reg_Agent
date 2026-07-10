@@ -13,7 +13,7 @@ load_dotenv()
 # Get API Keys
 GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
 PINECONE_API_KEY = st.secrets["PINECONE_API_KEY"]
-PINECONE_INDEX_NAME = st.secrets["PINECONE_INDEX_NAME"]
+PINECONE_INDEX_NAME = st.secrets["book-rag"]
 
 # Streamlit UI
 st.set_page_config(
