@@ -45,7 +45,7 @@ llm = ChatGroq(
 )
 
 # Load PDF
-pdf_path = "data/CS403 Handouts.pdf"
+pdf_path = "Data/CS403 Handouts.pdf"
 
 loader = PyPDFLoader(pdf_path)
 documents = loader.load()
@@ -75,7 +75,7 @@ embeddings = HuggingFaceEmbeddings(
 # st.success(f"Embedding dimension: {len(sample_vector)}")
 
 # Display first chunk
-st.subheader("First Chunk Preview")
+# st.subheader("First Chunk Preview")
 st.write(chunks[0].page_content[:1000])
 
 # Ask a question
