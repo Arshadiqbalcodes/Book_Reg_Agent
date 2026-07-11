@@ -74,9 +74,9 @@ embeddings = HuggingFaceEmbeddings(
 
 # st.success(f"Embedding dimension: {len(sample_vector)}")
 
-# # Display first chunk
-# st.subheader("First Chunk Preview")
-# st.write(chunks[0].page_content[:1000])
+# Display first chunk
+st.subheader("First Chunk Preview")
+st.write(chunks[0].page_content[:1000])
 
 # Ask a question
 question = st.text_input("Ask a question about the book")
